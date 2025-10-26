@@ -95,3 +95,70 @@
   background: #ee5a5a;
   transform: scale(1.02);
 }
+
+@media (max-width: 768px) {
+  .file-upload-card {
+    padding: 20px;
+  }
+
+  .file-upload-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .description {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+
+  .upload-btn {
+    padding: 15px;
+    font-size: 1rem;
+  }
+
+  .upload-icon {
+    font-size: 1.3rem;
+  }
+
+  .file-info {
+    padding: 15px;
+  }
+
+  .file-details {
+    gap: 10px;
+  }
+
+  .file-icon {
+    font-size: 1.5rem;
+  }
+
+  .file-name {
+    font-size: 0.95rem;
+  }
+
+  .file-stats {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .file-upload-card {
+    padding: 15px;
+  }
+
+  .file-upload-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .description {
+    font-size: 0.85rem;
+  }
+
+  .upload-btn {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+
+  .file-name {
+    font-size: 0.9rem;
+  }
+}
